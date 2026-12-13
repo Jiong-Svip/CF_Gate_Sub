@@ -66,12 +66,12 @@ DEFAULT_OPTIMAL_API = ""
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
-# 自定义优选域名（443 / 2083）；原默认池已全部注释保留，运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
+# 自定义优选域名（443）；原默认池已全部注释保留，运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     "yx.ars.cc.cd:443",
-    "cu.ars.cc.cd:443",
-    "yx.ars.cc.cd:2083",
-    "cu.ars.cc.cd:2083",
+    # "cu.ars.cc.cd:443",
+    # "yx.ars.cc.cd:2083",
+    # "cu.ars.cc.cd:2083",
     # 443 优选域名（20 个三网优化核心池）
     # "mfa.gov.ua:443",
     # "saas.sin.fan:443",
